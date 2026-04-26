@@ -1,0 +1,88 @@
+<div class="container mt-4">
+  <h2 class="mb-3">Add New Medicine</h2>
+
+  <!-- Form -->
+  <form (ngSubmit)="addMedicine()" #medicineForm="ngForm">
+    <!-- Full Name -->
+    <div class="mb-3">
+      <label for="fullName" class="form-label">Full Name</label>
+      <input
+        id="fullName"
+        type="text"
+        [(ngModel)]="medicine.fullName"
+        name="fullName"
+        class="form-control"
+        required
+      />
+    </div>
+
+    <!-- Brand -->
+    <div class="mb-3">
+      <label for="brand" class="form-label">Brand</label>
+      <input
+        id="brand"
+        type="text"
+        [(ngModel)]="medicine.brand"
+        name="brand"
+        class="form-control"
+        required
+      />
+    </div>
+       <!-- notes -->
+    <div class="mb-3">
+      <label for="notes" class="form-label">Note</label>
+      <input
+        id="notes"
+        type="text"
+        [(ngModel)]="medicine.notes"
+        name="notes"
+        class="form-control"
+        required
+      />
+    </div>
+
+    <!-- Quantity -->
+    <div class="mb-3">
+      <label for="quantity" class="form-label">Quantity</label>
+      <input
+        id="quantity"
+        type="number"
+        [(ngModel)]="medicine.quantity"
+        name="quantity"
+        class="form-control"
+        required
+      />
+    </div>
+
+    <!-- Price -->
+    <div class="mb-3">
+      <label for="price" class="form-label">Price</label>
+      <input
+        id="price"
+        type="number"
+        [(ngModel)]="medicine.price"
+        name="price"
+        class="form-control"
+        required
+      />
+    </div>
+
+    <!-- Expiry Date -->
+    <div class="mb-3">
+      <label for="expiryDate" class="form-label">Expiry Date</label>
+      <input
+        id="expiryDate"
+        type="date"
+        [(ngModel)]="medicine.expiryDate"
+        name="expiryDate"
+        class="form-control"
+        required
+      />
+    </div>
+
+    <!-- Submit Button -->
+    <button type="submit" class="btn btn-success">
+      Add Medicine
+    </button>
+  </form>
+</div>
